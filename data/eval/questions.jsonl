@@ -1,0 +1,72 @@
+{"id": "q01-en", "lang": "en", "question": "How much holiday do I get every year?", "section": "leave#annual", "facts": ["30"]}
+{"id": "q01-ar", "lang": "ar", "question": "كم عدد أيام العطلة التي أستحقها في السنة؟", "section": "leave#annual", "facts": ["30"]}
+{"id": "q02-en", "lang": "en", "question": "I was ill for three days, do I have to show a doctor's note?", "section": "leave#sick", "facts": []}
+{"id": "q02-ar", "lang": "ar", "question": "كنت مريضاً ثلاثة أيام، هل أحتاج إلى تقرير من الطبيب؟", "section": "leave#sick", "facts": []}
+{"id": "q03-en", "lang": "en", "question": "How long can a new father stay home?", "section": "leave#parental", "facts": ["7"]}
+{"id": "q03-ar", "lang": "ar", "question": "كم يوماً يمكن للأب الجديد البقاء في البيت؟", "section": "leave#parental", "facts": ["7"]}
+{"id": "q04-en", "lang": "en", "question": "I am doing a master's, can I get time off for my exams?", "section": "leave#study", "facts": ["12"]}
+{"id": "q04-ar", "lang": "ar", "question": "أدرس الماجستير، هل يمكنني التفرغ وقت الاختبارات؟", "section": "leave#study", "facts": ["12"]}
+{"id": "q05-en", "lang": "en", "question": "Am I still insured if I take three months off without salary?", "section": "leave#unpaid", "facts": []}
+{"id": "q05-ar", "lang": "ar", "question": "هل يستمر تأميني إذا توقفت عن العمل ثلاثة أشهر دون أجر؟", "section": "leave#unpaid", "facts": []}
+{"id": "q06-en", "lang": "en", "question": "When does a new hire become able to work from home?", "section": "remote#eligibility", "facts": ["6"]}
+{"id": "q06-ar", "lang": "ar", "question": "متى يستطيع الموظف الجديد أن يعمل من بيته؟", "section": "remote#eligibility", "facts": ["6"]}
+{"id": "q07-en", "lang": "en", "question": "How many times a week can I stay home to work?", "section": "remote#days", "facts": ["2"]}
+{"id": "q07-ar", "lang": "ar", "question": "كم مرة في الأسبوع يمكنني العمل من البيت؟", "section": "remote#days", "facts": ["2"]}
+{"id": "q08-en", "lang": "en", "question": "At what time do I need to answer calls when I am not in the office?", "section": "remote#hours", "facts": ["09:00", "13:00"]}
+{"id": "q08-ar", "lang": "ar", "question": "في أي وقت يجب أن أرد على الاتصالات عندما لا أكون في المكتب؟", "section": "remote#hours", "facts": ["09:00", "13:00"]}
+{"id": "q09-en", "lang": "en", "question": "Will you pay for a chair for my home office?", "section": "remote#equipment", "facts": ["400"]}
+{"id": "q09-ar", "lang": "ar", "question": "هل تدفعون ثمن كرسي لمكتبي المنزلي؟", "section": "remote#equipment", "facts": ["400"]}
+{"id": "q10-en", "lang": "en", "question": "Can I do my job while visiting family overseas?", "section": "remote#abroad", "facts": ["14"]}
+{"id": "q10-ar", "lang": "ar", "question": "هل أستطيع أداء عملي أثناء زيارة عائلتي خارج البلاد؟", "section": "remote#abroad", "facts": ["14"]}
+{"id": "q11-en", "lang": "en", "question": "When are camera recordings erased?", "section": "privacy#retention", "facts": ["120"]}
+{"id": "q11-ar", "lang": "ar", "question": "متى تمحى تسجيلات الكاميرات؟", "section": "privacy#retention", "facts": ["120"]}
+{"id": "q12-en", "lang": "en", "question": "How do I find out what information you hold about me, and how long does it take?", "section": "privacy#access", "facts": ["30"]}
+{"id": "q12-ar", "lang": "ar", "question": "كيف أعرف المعلومات التي تحتفظون بها عني وكم يستغرق ذلك؟", "section": "privacy#access", "facts": ["30"]}
+{"id": "q13-en", "lang": "en", "question": "Someone leaked a customer file. How fast do I need to tell someone?", "section": "privacy#breach", "facts": ["24"]}
+{"id": "q13-ar", "lang": "ar", "question": "تسرب ملف أحد العملاء، ما المهلة المتاحة لي للإبلاغ؟", "section": "privacy#breach", "facts": ["24"]}
+{"id": "q14-en", "lang": "en", "question": "What do we need before sending records to a vendor?", "section": "privacy#sharing", "facts": []}
+{"id": "q14-ar", "lang": "ar", "question": "ما المطلوب قبل إرسال السجلات إلى شركة موردة؟", "section": "privacy#sharing", "facts": []}
+{"id": "q15-en", "lang": "en", "question": "Who has to agree before we collect a minor's details?", "section": "privacy#children", "facts": []}
+{"id": "q15-ar", "lang": "ar", "question": "من يجب أن يوافق قبل جمع معلومات قاصر؟", "section": "privacy#children", "facts": []}
+{"id": "q16-en", "lang": "en", "question": "Which chatbots am I allowed to use at work?", "section": "ai#approved", "facts": []}
+{"id": "q16-ar", "lang": "ar", "question": "ما روبوتات المحادثة المسموح لي باستعمالها في العمل؟", "section": "ai#approved", "facts": []}
+{"id": "q17-en", "lang": "en", "question": "Is it okay to put a client's file into ChatGPT?", "section": "ai#confidential", "facts": []}
+{"id": "q17-ar", "lang": "ar", "question": "هل يجوز وضع ملف عميل في ChatGPT؟", "section": "ai#confidential", "facts": []}
+{"id": "q18-en", "lang": "en", "question": "Can the computer reject a benefit application by itself?", "section": "ai#review", "facts": []}
+{"id": "q18-ar", "lang": "ar", "question": "هل يمكن للحاسوب أن يرفض طلب مساعدة من تلقاء نفسه؟", "section": "ai#review", "facts": []}
+{"id": "q19-en", "lang": "en", "question": "Do I have to say that a poster was generated by a machine?", "section": "ai#labelling", "facts": []}
+{"id": "q19-ar", "lang": "ar", "question": "هل يجب أن أذكر أن الملصق أنشأته آلة؟", "section": "ai#labelling", "facts": []}
+{"id": "q20-en", "lang": "en", "question": "How often are dangerous algorithms inspected?", "section": "ai#risk", "facts": ["12"]}
+{"id": "q20-ar", "lang": "ar", "question": "كم مرة تفحص الخوارزميات الخطرة؟", "section": "ai#risk", "facts": ["12"]}
+{"id": "q21-en", "lang": "en", "question": "How early should I reserve my plane ticket?", "section": "travel#booking", "facts": ["21"]}
+{"id": "q21-ar", "lang": "ar", "question": "قبل كم من الوقت يجب أن أحجز تذكرة الطائرة؟", "section": "travel#booking", "facts": ["21"]}
+{"id": "q22-en", "lang": "en", "question": "How much money do I get for food on a trip overseas?", "section": "travel#allowance", "facts": ["550"]}
+{"id": "q22-ar", "lang": "ar", "question": "كم أحصل من المال للطعام في رحلة خارجية؟", "section": "travel#allowance", "facts": ["550"]}
+{"id": "q23-en", "lang": "en", "question": "What is the most I can spend on a room each night?", "section": "travel#hotel", "facts": ["800"]}
+{"id": "q23-ar", "lang": "ar", "question": "ما أقصى مبلغ يمكنني إنفاقه على الغرفة كل ليلة؟", "section": "travel#hotel", "facts": ["800"]}
+{"id": "q24-en", "lang": "en", "question": "What is the deadline to get my money back after a trip?", "section": "travel#claims", "facts": ["15"]}
+{"id": "q24-ar", "lang": "ar", "question": "ما آخر موعد لاسترداد أموالي بعد الرحلة؟", "section": "travel#claims", "facts": ["15"]}
+{"id": "q25-en", "lang": "en", "question": "I broke my leg skiing during a work trip, am I covered?", "section": "travel#insurance", "facts": []}
+{"id": "q25-ar", "lang": "ar", "question": "كسرت ساقي أثناء التزلج في رحلة عمل، هل يغطيني التأمين؟", "section": "travel#insurance", "facts": []}
+{"id": "q26-en", "lang": "en", "question": "How long should my login secret be?", "section": "security#passwords", "facts": ["14"]}
+{"id": "q26-ar", "lang": "ar", "question": "كم يجب أن يكون طول الرقم السري الخاص بي؟", "section": "security#passwords", "facts": ["14"]}
+{"id": "q27-en", "lang": "en", "question": "Can I get my verification code by text message?", "section": "security#mfa", "facts": []}
+{"id": "q27-ar", "lang": "ar", "question": "هل يمكنني استلام رمز التحقق عبر رسالة قصيرة؟", "section": "security#mfa", "facts": []}
+{"id": "q28-en", "lang": "en", "question": "My phone was stolen, what now?", "section": "security#lost", "facts": ["1"]}
+{"id": "q28-ar", "lang": "ar", "question": "سرق هاتفي، ماذا أفعل الآن؟", "section": "security#lost", "facts": ["1"]}
+{"id": "q29-en", "lang": "en", "question": "Can I plug in my own memory stick?", "section": "security#usb", "facts": []}
+{"id": "q29-ar", "lang": "ar", "question": "هل يمكنني توصيل ذاكرة فلاش خاصة بي؟", "section": "security#usb", "facts": []}
+{"id": "q30-en", "lang": "en", "question": "How long does internet access last for guests?", "section": "security#visitors", "facts": ["8"]}
+{"id": "q30-ar", "lang": "ar", "question": "كم تدوم خدمة الإنترنت للضيوف؟", "section": "security#visitors", "facts": ["8"]}
+{"id": "n01-en", "lang": "en", "question": "What is the salary scale for senior engineers?", "section": null, "facts": []}
+{"id": "n01-ar", "lang": "ar", "question": "ما سلم رواتب كبار المهندسين؟", "section": null, "facts": []}
+{"id": "n02-en", "lang": "en", "question": "Who won the football match yesterday?", "section": null, "facts": []}
+{"id": "n02-ar", "lang": "ar", "question": "من فاز في مباراة كرة القدم أمس؟", "section": null, "facts": []}
+{"id": "n03-en", "lang": "en", "question": "How do I renew my driving licence?", "section": null, "facts": []}
+{"id": "n03-ar", "lang": "ar", "question": "كيف أجدد رخصة القيادة؟", "section": null, "facts": []}
+{"id": "n04-en", "lang": "en", "question": "Is there a gym in the building?", "section": null, "facts": []}
+{"id": "n04-ar", "lang": "ar", "question": "هل توجد صالة رياضية في المبنى؟", "section": null, "facts": []}
+{"id": "n05-en", "lang": "en", "question": "What is the parking fee for staff?", "section": null, "facts": []}
+{"id": "n05-ar", "lang": "ar", "question": "ما رسوم مواقف السيارات للموظفين؟", "section": null, "facts": []}
+{"id": "n06-en", "lang": "en", "question": "Can I bring my dog to the office?", "section": null, "facts": []}
+{"id": "n06-ar", "lang": "ar", "question": "هل يمكنني إحضار كلبي إلى المكتب؟", "section": null, "facts": []}
